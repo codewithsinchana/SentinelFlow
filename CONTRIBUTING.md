@@ -104,10 +104,10 @@ suggestions, tests, and documentation.
 
 Contributors must understand the code they submit and review and test their
 own changes. AI-generated code must not introduce security vulnerabilities or
-licensing violations. Disclose substantial AI assistance when submitting a pull
-request, and remain responsible for the correctness and originality of each
-contribution. AI tools should support learning and development, not replace
-genuine technical understanding.
+licensing violations. Contributors should disclose substantial AI assistance
+when submitting a PR. Contributors remain responsible for the correctness and
+originality of each contribution. AI tools should support learning and
+development, not replace genuine technical understanding.
 
 ## Code of Conduct
 

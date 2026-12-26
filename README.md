@@ -2,8 +2,10 @@
 
 SentinelFlow is an open-source project aiming to build an explainable
 AI-powered network intrusion detection and incident response platform. Its
-goal is to combine network traffic analysis and machine learning so potential
-threat alerts are understandable and actionable.
+goal is to combine network traffic analysis and machine learning to address
+alerts from traditional intrusion detection systems that lack sufficient
+explanation, making potential threats more understandable, accessible, and
+actionable.
 
 ## Project Status
 
@@ -83,11 +85,10 @@ remain planned and may evolve based on community feedback.
 
 ## Contributing
 
-Contributions are welcome in backend, frontend, machine learning,
-cybersecurity, testing, and documentation. See
-[CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow and
-[existing issues](https://github.com/codewithsinchana/SentinelFlow/issues) to
-find work.
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the
+contributor guide and the
+[open issues](https://github.com/codewithsinchana/SentinelFlow/issues) to find
+work.
 
 ## License
 

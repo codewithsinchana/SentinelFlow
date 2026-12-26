@@ -1,37 +1,44 @@
 # Contributing to SentinelFlow
 
 Thank you for your interest in contributing to SentinelFlow. We welcome
-developers, students, cybersecurity enthusiasts, and researchers. The project
-is in its planning stage; application setup and test commands are not yet
-available.
+developers, students, cybersecurity enthusiasts, and researchers.
 
-## Recommended workflow
+See [README.md](README.md) for the project status and an overview of planned
+work.
 
-### Find an issue
+## Contribution Areas
+
+- Network traffic monitoring and analysis
+- Machine-learning-based intrusion detection
+- Explainable AI
+- Backend and frontend development
+- Testing and documentation
+
+## Selecting an Issue
 
 1. Review the [open issues](https://github.com/codewithsinchana/SentinelFlow/issues)
-   and existing discussions before starting.
-2. Check whether an issue is already assigned or someone is actively working
-   on it. If so, leave a comment before beginning to avoid duplicate work.
-3. For a substantial or potentially disruptive change, discuss the approach
-   on the related issue before implementation.
+   and existing discussions.
+2. Check whether an issue is assigned or actively being discussed before
+   starting work.
+3. For a substantial or disruptive change, discuss the approach on the issue
+   before implementation.
 
-For substantial changes without an existing issue, consider opening an issue
-to discuss the approach.
+For substantial work without an existing issue, consider opening one to
+discuss the proposal.
 
-### Set up your fork
+## Fork, Clone, and Branch
 
 1. Fork [the SentinelFlow repository](https://github.com/codewithsinchana/SentinelFlow)
    on GitHub.
-2. Clone your fork and enter the repository:
+2. Clone your fork:
 
    ```sh
    git clone https://github.com/<your-username>/SentinelFlow.git
    cd SentinelFlow
    ```
 
-3. Add the original repository as `upstream` and update your local `main`
-   branch before creating a contribution branch:
+3. Add the original repository as `upstream`, then fetch its latest `main`
+   branch:
 
    ```sh
    git remote add upstream https://github.com/codewithsinchana/SentinelFlow.git
@@ -40,70 +47,68 @@ to discuss the approach.
    git merge upstream/main
    ```
 
-   If the upstream default branch changes, use its current name instead of
-   `main`.
-4. Create a dedicated branch for your change. For example:
+4. Create a dedicated branch from `main`. For example:
 
    ```sh
    git switch -c docs/improve-readme
    ```
 
-   Branch names such as `docs/...`, `fix/...`, and `feature/...` make the
-   purpose clear; these are examples, not additional naming requirements.
+   Use branch names that describe the change, such as `docs/...`, `fix/...`,
+   or `feature/...`; these are examples, not additional naming requirements.
 
-### Make and review your changes
+## Make and Validate Changes
 
-- Keep each contribution focused and follow conventions already present in
-  the repository.
-- For documentation changes, preserve the project's technical intent and
-  distinguish implemented functionality from proposals.
-- Add or update tests where appropriate when working on code. No test command
-  is currently defined in the repository.
-- Before committing, review your changes with `git status --short` and
-  `git diff`. Check that only intended files changed and that documentation
-  links and commands are accurate.
-- Use clear commit messages. The existing example uses an `Add:` prefix; for
-  example:
+- Keep changes focused and follow conventions already present in the
+  repository.
+- Review `git status --short` and `git diff` before committing.
+- For documentation, preserve the project's original technical meaning and
+  clearly distinguish planned or proposed functionality from implementation.
+- Add or update tests for code contributions when test infrastructure exists.
+- Check Markdown headings, code fences, links, and local paths before
+  submitting documentation.
+- Use clear commit messages following existing conventions. The repository
+  currently shows `Add: describe your contribution` as an example:
 
   ```sh
   git commit -m "Add: clarify project setup status"
   ```
 
-### Open a pull request
+## Push and Open a Pull Request
 
-1. Push your branch to your fork:
+1. Push the branch to your fork:
 
    ```sh
    git push -u origin docs/improve-readme
    ```
 
-   Replace the example branch name with your branch.
-2. Open a pull request from your fork's branch to the original
-   `codewithsinchana/SentinelFlow` repository's default branch (currently
-   `main`).
-3. Describe what changed and why, include relevant validation details, and
-   link the issue with a closing keyword, for example: `Closes #123`.
-4. Respond to review feedback by making focused updates on your branch and
-   keeping the pull request description current.
+2. Open a pull request from the fork branch to the original repository's
+   default branch, `main`.
+3. Explain the purpose and scope of the change, describe validation performed,
+   and link the related issue with a closing keyword such as `Closes #123`.
+4. Respond to review feedback by updating the same branch and pull request.
 
-## Contribution areas
+## Security and Privacy
 
-- Network traffic monitoring and analysis
-- Machine-learning-based intrusion detection
-- Explainable AI
-- Frontend and backend development
-- Testing and documentation
+- Never commit passwords, API keys, tokens, or other secrets.
+- Do not upload private network traffic or sensitive packet captures.
+- Do not submit real malicious payloads or unauthorized attack traffic.
+- Process only authorized network traffic and validate uploaded PCAP files.
+- Use legally accessible datasets, document their sources and licenses, and
+  avoid committing large datasets directly to GitHub.
 
-## Security and privacy requirements
+## AI-Assisted Contributions
 
-- Never upload passwords, API keys, or private network traffic.
-- Do not submit real malicious payloads or generate unauthorized attack
-  traffic. Only capture traffic or actively test systems when you are
-  authorized to do so.
-- Use legally accessible datasets and document their sources and licenses;
-  avoid committing large datasets to the repository.
+SentinelFlow permits responsible AI-assisted contributions. AI tools may help
+with understanding code or documentation, debugging, implementation
+suggestions, tests, and documentation.
 
-## Collaboration
+Contributors must understand the code they submit and review and test their
+own changes. AI-generated code must not introduce security vulnerabilities or
+licensing violations. Disclose substantial AI assistance when submitting a pull
+request, and remain responsible for the correctness and originality of each
+contribution. AI tools should support learning and development, not replace
+genuine technical understanding.
 
-Be respectful, inclusive, and constructive in issues, pull requests, and
-reviews. Thank you for helping improve SentinelFlow.
+## Code of Conduct
+
+Be respectful, inclusive, collaborative, and supportive of all contributors.

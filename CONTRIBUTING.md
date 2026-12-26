@@ -41,6 +41,25 @@ We welcome developers, students, cybersecurity enthusiasts, and researchers to c
 - Clearly describe your changes in pull requests.
 - Link related issues whenever possible.
 
+## AI Contribution Policy
+
+SentinelFlow permits responsible AI-assisted contributions.
+
+Contributors may use AI tools for:
+- Understanding code and documentation.
+- Debugging and troubleshooting.
+- Generating implementation suggestions.
+- Improving tests and documentation.
+
+Requirements:
+- Contributors must understand the code they submit.
+- All submitted code must be reviewed and tested by the contributor.
+- AI-generated code must not introduce security vulnerabilities or licensing violations.
+- Contributors should disclose substantial AI assistance when submitting a PR.
+- Contributors remain responsible for the correctness and originality of their contributions.
+
+AI tools should support learning and development, not replace genuine technical understanding.
+
 ## Code of Conduct
 
 Be respectful, inclusive, collaborative, and supportive of all contributors.

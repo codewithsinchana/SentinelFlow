@@ -1,76 +1,94 @@
 # SentinelFlow
 
-### An Explainable AI-Powered Network Intrusion Detection and Incident Response Platform
+SentinelFlow is an open-source project aiming to build an explainable
+AI-powered network intrusion detection and incident response platform. Its
+goal is to combine network traffic analysis and machine learning so potential
+threat alerts are understandable and actionable.
 
-SentinelFlow is an open-source cybersecurity platform that combines machine learning, network traffic analysis, and explainable AI to identify and investigate potential network threats.
+## Project Status
 
-## Problem Statement
+SentinelFlow is in its initial planning and foundation stage. This repository
+currently contains project documentation and issue templates; it does not yet
+contain application source code, dependency manifests, or commands for
+installing, running, or testing an application.
 
-Traditional network intrusion detection systems often generate alerts without providing sufficient explanations. SentinelFlow aims to make threat detection more understandable, accessible, and actionable.
+The features and technologies described below are planned or proposed, not
+implemented functionality.
 
-## Key Features (Planned)
+## Planned Capabilities
 
-- **Network Traffic Monitoring:** Analyze network traffic and identify suspicious patterns.
-- **AI-Powered Threat Detection:** Detect potential attacks using machine learning.
-- **Explainable AI:** Provide understandable explanations for detected threats.
-- **Threat Classification:** Identify suspicious activities such as port scanning and denial-of-service patterns.
-- **Security Dashboard:** Visualize network activity, alerts, and threat statistics.
-- **Incident Management:** Support investigation and documentation of security events.
+- Network traffic monitoring and suspicious-pattern analysis
+- AI-powered threat detection
+- Explainable alerts that identify factors behind a classification
+- Classification of activities such as port scanning and denial-of-service
+  patterns
+- A security dashboard for activity, alerts, and threat statistics
+- Incident investigation and reporting
 
-## Technology Stack
+## Proposed Technology Stack
 
-- Python
-- Flask / FastAPI
-- React.js
-- Scikit-learn
-- Pandas
-- Scapy
-- SQLite / PostgreSQL
-- Docker
+These technologies are proposed by the existing project documentation and are
+not currently installed dependencies:
 
-## Project Architecture
+| Area | Proposed technology |
+| --- | --- |
+| Backend | Python, Flask or FastAPI |
+| Frontend | React, TypeScript, Recharts |
+| Machine learning | Python, scikit-learn, Pandas, NumPy |
+| Traffic analysis | Scapy |
+| Storage | SQLite or PostgreSQL |
+| Deployment | Docker |
 
-The project is organized into independent modules:
+## Repository Structure
 
-```text
-SentinelFlow/
-├── backend/
-├── frontend/
-├── ml/
-├── datasets/
-├── docs/
-├── tests/
-├── README.md
-├── CONTRIBUTING.md
-├── LICENSE
-└── .gitignore
+- [`.github/`](.github/) - Issue templates.
+- [`backend/`](backend/README.md) - Planned backend services and REST APIs.
+- [`datasets/`](datasets/README.md) - Dataset sourcing and handling guidance.
+- [`docs/`](docs/) - Architecture and project roadmap documentation.
+  - [`architecture.md`](docs/architecture.md) - Proposed system architecture.
+  - [`roadmap.md`](docs/roadmap.md) - Planned project phases.
+- [`frontend/`](frontend/README.md) - Planned web dashboard.
+- [`ml/`](ml/README.md) - Planned machine-learning components.
+- [`tests/`](tests/README.md) - Planned automated tests.
+- [`.gitignore`](.gitignore) - Git ignore rules.
+- [`CONTRIBUTING.md`](CONTRIBUTING.md) - Contribution workflow and guidelines.
+- [`LICENSE`](LICENSE) - MIT license.
+
+The module directories currently contain planning documentation, not runnable
+implementations.
+
+## Getting Started
+
+To browse the repository documentation locally:
+
+```sh
+git clone https://github.com/codewithsinchana/SentinelFlow.git
+cd SentinelFlow
 ```
 
 ## Development Roadmap
 
-- [ ] Phase 1: Project architecture and environment setup
-- [ ] Phase 2: Network traffic collection and preprocessing
-- [ ] Phase 3: Machine learning-based threat detection
-- [ ] Phase 4: Explainable AI integration
-- [ ] Phase 5: Interactive security dashboard
-- [ ] Phase 6: Incident investigation and reporting
-- [ ] Phase 7: Testing, documentation, and deployment
+The original roadmap has seven planned phases:
 
-## Open Source Contributions
+1. Foundation and Architecture
+2. Network Traffic Analysis
+3. AI-Based Intrusion Detection
+4. Explainable AI
+5. Security Dashboard
+6. Incident Management
+7. Testing and Deployment
 
-We welcome contributions in:
+See [docs/roadmap.md](docs/roadmap.md) for the full phase details. All phases
+remain planned and may evolve based on community feedback.
 
-- Artificial Intelligence and Machine Learning
-- Cybersecurity and Network Analysis
-- Frontend and Backend Development
-- Testing and Documentation
+## Contributing
 
-Please read `CONTRIBUTING.md` before submitting a pull request.
-
-## Project Status
-
-Currently in the initial development and planning stage.
+Contributions are welcome in backend, frontend, machine learning,
+cybersecurity, testing, and documentation. See
+[CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow and
+[existing issues](https://github.com/codewithsinchana/SentinelFlow/issues) to
+find work.
 
 ## License
 
-This project is licensed under the MIT License.
+SentinelFlow is distributed under the [MIT License](LICENSE).
